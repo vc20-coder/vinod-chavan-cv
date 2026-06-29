@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Vinod Chavan - Senior Manager, Pharmaceutical Quality Control, Stability Studies & Regulatory Compliance | 22+ Years Experience">
+    <title>Vinod Chavan | Senior Manager — Pharmaceutical Quality Control</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+        :root{
+            --bg-primary:#050810;
+            --bg-secondary:#0a0f1e;
+            --bg-tertiary:#0f1529;
+            --accent-1:#00e5ff;
+            --accent-2:#7c4dff;
+            --accent-3:#00e676;
+            --accent-glow:rgba(0,229,255,0.25);
+            --accent-glow2:rgba(124,77,255,0.2);
+            --text-primary:#eef0fb;
+            --text-secondary:#9aa3c0;
+            --text-muted:#6b7599;
+            --glass:rgba(255,255,255,0.03);
+            --glass-border:rgba(255,255,255,0.07);
+            --glass-hover:rgba(255,255,255,0.07);
+            --radius:24px;
+            --radius-sm:14px;
+            --transition:0.5s cubic-bezier(0.22,1,0.36,1);
+            --font-heading:'Plus Jakarta Sans',system-ui,sans-serif;
+            --font-body:'DM Sans',system-ui,sans-serif;
+            --font-mono:'JetBrains Mono','Courier New',monospace;
+        }
+        html{scroll-behavior:auto;font-size:16px}
+        body{font-family:var(--font-body);background:var(--bg-primary);color:var(--text-primary);overflow-x:hidden;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-weight:400;line-height:1.6}
+        a{color:inherit;text-decoration:none}
+        img{max-width:100%;display:block}
+        ::selection{background:var(--accent-1);color:var(--bg-primary)}
+        body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");opacity:0.018;pointer-events:none;z-index:100000}
+        .cur{position:fixed;width:8px;height:8px;background:var(--accent-1);border-radius:50%;pointer-events:none;z-index:999999;transform:translate(-50%,-50%);transition:width .25s,height .25s,background .25s,box-shadow .25s;mix-blend-mode:difference}
+        .cur-ring{position:fixed;width:44px;height:44px;border:1.5px solid rgba(0,229,255,0.35);border-radius:50%;pointer-events:none;z-index:999998;transform:translate(-50%,-50%);transition:width .35s,height .35s,border-color .35s}
+        .cur.hover{width:18px;height:18px;background:var(--accent-3);box-shadow:0 0 25px var(--accent-3)}
+        .cur-ring.hover{width:70px;height:70px;border-color:rgba(0,230,118,0.4)}
+        .loader{position:fixed;inset:0;background:var(--bg-primary);z-index:999999;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .9s ease,visibility .9s ease}
+        .loader.done{opacity:0;visibility:hidden}
+        .loader-helix{width:80px;height:80px;position:relative;margin-bottom:36px}
+        .loader-helix span{position:absolute;width:10px;height:10px;border-radius:50%;animation:helix 2s ease-in-out infinite}
+        .loader-helix span:nth-child(1){background:var(--accent-1);animation-delay:0s}
+        .loader-helix span:nth-child(2){background:var(--accent-2);animation-delay:0.3s}
+        .loader-helix span:nth-child(3){background:var(--accent-3);animation-delay:0.6s}
+        @keyframes helix{0%,100%{left:10px;top:50%;transform:translateY(-50%) scale(1)}25%{left:50%;top:10px;transform:translate(-50%,0) scale(0.7)}50%{left:50%;top:50%;transform:translate(-50%,-50%) scale(1.2)}75%{left:50%;top:70px;transform:translate(-50%,0) scale(0.7)}}
+        .loader-title{font-family:var(--font-heading);font-size:1.15rem;font-weight:700;letter-spacing:.18em;color:var(--text-secondary);margin-bottom:24px}
+        .loader-bar{width:180px;height:2px;background:rgba(255,255,255,0.04);border-radius:1px;overflow:hidden}
+        .loader-bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent-1),var(--accent-2),var(--accent-3));border-radius:1px;animation:load 2.2s ease forwards}
+        @keyframes load{to{width:100%}}
+        .scr{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));z-index:100001;transform-origin:left;transform:scaleX(0)}
+        .nav{position:fixed;top:0;left:0;right:0;z-index:99999;padding:24px 60px;display:flex;align-items:center;justify-content:space-between;transition:all .5s ease}
+        .nav.scrolled{padding:14px 60px;background:rgba(5,8,16,0.85);backdrop-filter:blur(30px) saturate(180%);border-bottom:1px solid var(--glass-border)}
+        .nav-logo{font-family:var(--font-heading);font-size:1.7rem;font-weight:800;letter-spacing:.02em}
+        .nav-logo em{font-style:normal;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .nav-links{display:flex;gap:36px;list-style:none}
+        .nav-links a{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--text-secondary);transition:color .3s;position:relative}
+        .nav-links a::after{content:'';position:absolute;bottom:-5px;left:0;width:0;height:1.5px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));transition:width .4s}
+        .nav-links a:hover{color:var(--accent-1)}
+        .nav-links a:hover::after{width:100%}
+        .nav-cta{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:12px 28px;border:1px solid rgba(0,229,255,0.3);border-radius:100px;color:var(--accent-1);background:transparent;cursor:pointer;transition:all .4s}
+        .nav-cta:hover{background:var(--accent-1);color:var(--bg-primary);border-color:var(--accent-1);box-shadow:0 0 40px rgba(0,229,255,0.3)}
+        .nav-burger{display:none;flex-direction:column;gap:6px;cursor:pointer;z-index:100001}
+        .nav-burger span{width:26px;height:1.5px;background:var(--text-primary);transition:all .3s}
+        .nav-burger.on span:nth-child(1){transform:rotate(45deg) translate(5px,5px)}
+        .nav-burger.on span:nth-child(2){opacity:0}
+        .nav-burger.on span:nth-child(3){transform:rotate(-45deg) translate(5px,-5px)}
+        .mob{display:none;position:fixed;inset:0;background:rgba(5,8,16,0.97);backdrop-filter:blur(40px);z-index:100000;flex-direction:column;align-items:center;justify-content:center;gap:28px}
+        .mob.on{display:flex}
+        .mob a{font-family:var(--font-heading);font-size:2rem;font-weight:700;color:var(--text-primary);transition:color .3s}
+        .mob a:hover{color:var(--accent-1)}
+        .bg-mesh{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+        .mesh-orb{position:absolute;border-radius:50%;filter:blur(100px);opacity:.12;animation:meshFloat 20s ease-in-out infinite}
+        .mesh-orb:nth-child(1){width:600px;height:600px;background:var(--accent-1);top:-10%;left:-10%;animation-duration:25s}
+        .mesh-orb:nth-child(2){width:500px;height:500px;background:var(--accent-2);bottom:-10%;right:-10%;animation-duration:30s;animation-delay:-5s}
+        .mesh-orb:nth-child(3){width:400px;height:400px;background:var(--accent-3);top:50%;left:50%;animation-duration:22s;animation-delay:-10s}
+        @keyframes meshFloat{0%,100%{transform:translate(0,0) scale(1)}33%{transform:translate(80px,-60px) scale(1.1)}66%{transform:translate(-40px,40px) scale(0.9)}}
+        .sec{position:relative;padding:140px 7%;overflow:hidden;z-index:1}
+        .sec-inner{max-width:1400px;margin:0 auto}
+        .sec-header{margin-bottom:80px}
+        .sec-label{display:inline-flex;align-items:center;gap:14px;font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.15em;text-transform:uppercase;color:var(--accent-1);margin-bottom:20px}
+        .sec-label::before{content:'';width:40px;height:1.5px;background:linear-gradient(90deg,var(--accent-1),transparent)}
+        .sec-title{font-family:var(--font-heading);font-size:clamp(2.4rem,4.2vw,3.6rem);font-weight:800;line-height:1.18;color:var(--text-primary);margin-bottom:20px;letter-spacing:-.01em}
+        .sec-title span{background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .sec-sub{font-size:1.08rem;font-weight:400;color:var(--text-secondary);max-width:620px;line-height:1.75}
+        .bar{width:50px;height:3px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));margin:20px 0;border-radius:2px}
+        .rv{opacity:0;transform:translateY(50px)}
+        .rv-l{opacity:0;transform:translateX(-60px)}
+        .rv-r{opacity:0;transform:translateX(60px)}
+        .hero{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;z-index:1}
+        .hero-canvas{position:absolute;inset:0;z-index:0}
+        .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,8,16,0.2) 0%,rgba(5,8,16,0.6) 70%,var(--bg-primary) 100%);z-index:1}
+        .hero-inner{position:relative;z-index:2;padding:0 7%;width:100%;max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1fr 400px;gap:80px;align-items:center}
+        .hero-text{padding-top:100px}
+        .hero-tag{display:inline-flex;align-items:center;gap:10px;padding:10px 22px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.15);border-radius:100px;font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--accent-1);margin-bottom:36px;backdrop-filter:blur(12px)}
+        .hero-tag i{animation:pulse 2s infinite}
+        @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(0.8)}}
+        .hero-name{font-family:var(--font-heading);font-size:clamp(3rem,6vw,5.5rem);font-weight:800;line-height:1.1;letter-spacing:-.02em;color:var(--text-primary);margin-bottom:24px;position:relative}
+        .hero-name::after{content:'';position:absolute;bottom:-10px;left:0;width:120px;height:3px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));border-radius:2px}
+        .hero-role{display:block;font-family:var(--font-mono);font-size:.78rem;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin-bottom:6px;padding-top:12px}
+        .hero-role.accent{color:var(--accent-1)}
+        .hero-tw{margin:36px 0 44px;height:44px;display:flex;align-items:center}
+        .hero-tw-text{font-family:var(--font-heading);font-size:clamp(1.15rem,2vw,1.6rem);font-weight:500;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .tw-cursor{display:inline-block;width:2.5px;height:1.1em;background:var(--accent-3);margin-left:4px;animation:blnk 1s infinite;vertical-align:text-bottom}
+        @keyframes blnk{0%,50%{opacity:1}51%,100%{opacity:0}}
+        .hero-stats{display:flex;gap:48px;margin-bottom:48px}
+        .h-stat-num{font-family:var(--font-heading);font-size:2.6rem;font-weight:800;line-height:1.2;background:linear-gradient(135deg,var(--accent-1),var(--accent-3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .h-stat-lbl{font-family:var(--font-mono);font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-top:4px}
+        .hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+        .btn-p{display:inline-flex;align-items:center;gap:10px;padding:16px 38px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));color:var(--bg-primary);font-family:var(--font-mono);font-size:.76rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;border:none;border-radius:100px;cursor:pointer;transition:all var(--transition);position:relative;overflow:hidden}
+        .btn-p::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--accent-2),var(--accent-3));opacity:0;transition:opacity .4s}
+        .btn-p:hover::after{opacity:1}
+        .btn-p:hover{transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,229,255,0.35)}
+        .btn-p span,.btn-p i{position:relative;z-index:1}
+        .btn-o{display:inline-flex;align-items:center;gap:10px;padding:16px 38px;background:transparent;color:var(--text-primary);font-family:var(--font-mono);font-size:.76rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;border:1px solid rgba(255,255,255,0.12);border-radius:100px;cursor:pointer;transition:all var(--transition)}
+        .btn-o:hover{border-color:var(--accent-1);color:var(--accent-1);background:rgba(0,229,255,0.04);transform:translateY(-3px);box-shadow:0 0 30px rgba(0,229,255,0.1)}
+        .hero-portrait{position:relative;display:flex;justify-content:center;padding-top:100px}
+        .port-frame{position:relative;width:340px;height:420px;border-radius:var(--radius);overflow:hidden;background:linear-gradient(135deg,var(--bg-tertiary),var(--bg-secondary));border:1px solid var(--glass-border)}
+        .port-frame::before{content:'';position:absolute;inset:-2px;border-radius:var(--radius);background:conic-gradient(from 0deg,var(--accent-1),var(--accent-2),var(--accent-3),var(--accent-1));z-index:-1;animation:portGlow 5s linear infinite;opacity:.5;filter:blur(6px)}
+        @keyframes portGlow{to{transform:rotate(360deg)}}
+        .port-frame img{width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+        .port-badge{position:absolute;padding:14px 22px;background:rgba(5,8,16,0.85);backdrop-filter:blur(24px);border:1px solid var(--glass-border);border-radius:var(--radius-sm);font-family:var(--font-mono);font-size:.7rem;font-weight:500;letter-spacing:.06em;color:var(--accent-1);white-space:nowrap;animation:floatB 5s ease-in-out infinite}
+        .port-badge:nth-child(2){top:12%;right:-25px;animation-delay:-1s}
+        .port-badge:nth-child(3){bottom:18%;left:-30px;animation-delay:-3s}
+        .port-badge i{margin-right:8px}
+        @keyframes floatB{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+        .scroll-ind{position:absolute;bottom:40px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:10px;cursor:pointer}
+        .scroll-ind span{font-family:var(--font-mono);font-size:.62rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--text-muted);writing-mode:vertical-lr}
+        .scroll-line{width:1.5px;height:50px;background:linear-gradient(to bottom,var(--accent-1),transparent);animation:scrl 2s ease-in-out infinite}
+        @keyframes scrl{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+        .fl-icons{position:absolute;inset:0;z-index:1;pointer-events:none;overflow:hidden}
+        .fl-icon{position:absolute;font-size:1.2rem;color:rgba(0,229,255,0.08);animation:flIcon linear infinite}
+        @keyframes flIcon{0%{transform:translateY(110vh) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-80px) rotate(360deg);opacity:0}}
+        .about{background:radial-gradient(ellipse at 20% 80%,rgba(0,229,255,0.03) 0%,transparent 50%)}
+        .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+        .about-story p{font-size:1.1rem;font-weight:400;line-height:1.85;color:var(--text-secondary);margin-bottom:24px}
+        .about-story strong{color:var(--accent-1);font-weight:600}
+        .about-chips{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:40px}
+        .chip{display:flex;align-items:center;gap:14px;padding:16px 22px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius-sm);backdrop-filter:blur(14px);transition:all var(--transition)}
+        .chip:hover{border-color:rgba(0,229,255,0.2);background:rgba(0,229,255,0.04);transform:translateY(-3px)}
+        .chip i{font-size:.9rem;color:var(--accent-1);width:20px;text-align:center}
+        .chip span{font-family:var(--font-body);font-size:.88rem;font-weight:500;color:var(--text-primary)}
+        .about-counters{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+        .cnt{padding:36px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);text-align:center;transition:all var(--transition);position:relative;overflow:hidden}
+        .cnt::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));transform:scaleX(0);transition:transform .5s}
+        .cnt:hover::before{transform:scaleX(1)}
+        .cnt:hover{border-color:rgba(0,229,255,0.15);transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,229,255,0.08)}
+        .cnt-icon{font-size:2rem;margin-bottom:16px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .cnt-num{font-family:var(--font-heading);font-size:3.2rem;font-weight:800;color:var(--text-primary);line-height:1.2;margin-bottom:10px}
+        .cnt-lbl{font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+        .tl-sec{background:radial-gradient(ellipse at 80% 20%,rgba(124,77,255,0.04) 0%,transparent 50%)}
+        .tl{position:relative;padding:20px 0}
+        .tl::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(to bottom,transparent,var(--glass-border),var(--glass-border),transparent);transform:translateX(-50%)}
+        .tl-prog{position:absolute;left:50%;top:0;width:2px;height:0;background:linear-gradient(to bottom,var(--accent-1),var(--accent-2));transform:translateX(-50%);z-index:1}
+        .tl-item{position:relative;display:grid;grid-template-columns:1fr 80px 1fr;align-items:start;margin-bottom:60px}
+        .tl-item:nth-child(odd) .tl-card{grid-column:1}
+        .tl-item:nth-child(odd) .tl-sp{grid-column:3}
+        .tl-item:nth-child(even) .tl-card{grid-column:3}
+        .tl-item:nth-child(even) .tl-sp{grid-column:1}
+        .tl-item:nth-child(even) .tl-dot{grid-column:2}
+        .tl-dot{grid-column:2;width:22px;height:22px;background:var(--bg-primary);border:2.5px solid var(--accent-1);border-radius:50%;justify-self:center;margin-top:28px;position:relative;z-index:2;transition:all .4s}
+        .tl-dot.act{background:var(--accent-1);box-shadow:0 0 25px rgba(0,229,255,0.5)}
+        .tl-card{padding:36px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition)}
+        .tl-card:hover{border-color:rgba(0,229,255,0.15);transform:translateY(-6px);box-shadow:0 20px 60px rgba(0,229,255,0.06)}
+        .tl-dur{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;color:var(--accent-1);margin-bottom:10px}
+        .tl-role{font-family:var(--font-heading);font-size:1.5rem;font-weight:700;color:var(--text-primary);margin-bottom:6px;line-height:1.3}
+        .tl-comp{font-family:var(--font-mono);font-size:.76rem;font-weight:500;letter-spacing:.06em;color:var(--text-muted);margin-bottom:16px}
+        .tl-desc{font-size:.95rem;font-weight:400;line-height:1.75;color:var(--text-secondary);margin-bottom:16px}
+        .tl-tags{display:flex;flex-wrap:wrap;gap:8px}
+        .tl-item:nth-child(odd) .tl-tags{justify-content:flex-end}
+        .tl-tag{padding:5px 14px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);border-radius:100px;font-family:var(--font-mono);font-size:.64rem;font-weight:500;letter-spacing:.04em;color:var(--accent-1)}
+        .tl-expand{display:inline-flex;align-items:center;gap:7px;margin-top:14px;font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.06em;color:var(--accent-2);cursor:pointer;background:none;border:none;transition:gap .3s}
+        .tl-expand:hover{gap:12px}
+        .tl-expand i{transition:transform .3s}
+        .tl-det{max-height:0;overflow:hidden;transition:max-height .6s ease}
+        .tl-det.open{max-height:500px}
+        .tl-det-inner{padding-top:18px;border-top:1px solid var(--glass-border);margin-top:18px}
+        .tl-det-inner ul{list-style:none}
+        .tl-det-inner li{position:relative;padding-left:18px;font-size:.92rem;line-height:1.85;color:var(--text-secondary);font-weight:400}
+        .tl-det-inner li::before{content:'';position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--accent-3);border-radius:50%}
+        .dash-sec{background:radial-gradient(ellipse at 50% 50%,rgba(0,229,255,0.04) 0%,transparent 60%)}
+        .dash-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:56px}
+        .dash-card{padding:36px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);text-align:center;transition:all var(--transition);position:relative;overflow:hidden}
+        .dash-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,229,255,0.03),rgba(124,77,255,0.03));opacity:0;transition:opacity .4s;border-radius:var(--radius)}
+        .dash-card:hover::after{opacity:1}
+        .dash-card:hover{border-color:rgba(0,229,255,0.2);transform:translateY(-8px);box-shadow:0 24px 60px rgba(0,229,255,0.1)}
+        .dash-card>*{position:relative;z-index:1}
+        .dash-ic{font-size:2.2rem;margin-bottom:18px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .dash-num{font-family:var(--font-heading);font-size:3.2rem;font-weight:800;color:var(--text-primary);line-height:1.2;margin-bottom:10px}
+        .dash-lbl{font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted)}
+        .reg-badges{display:flex;justify-content:center;gap:28px;flex-wrap:wrap}
+        .reg-badge{display:flex;flex-direction:column;align-items:center;gap:14px;padding:32px 40px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition);min-width:150px}
+        .reg-badge:hover{border-color:var(--accent-1);transform:translateY(-6px);box-shadow:0 20px 50px rgba(0,229,255,0.1)}
+        .reg-badge-ic{width:54px;height:54px;border-radius:50%;background:rgba(0,229,255,0.08);border:1px solid rgba(0,229,255,0.15);display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1rem;font-weight:700;color:var(--accent-1)}
+        .reg-badge-name{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;color:var(--text-primary);text-transform:uppercase}
+        .reg-badge-st{font-family:var(--font-mono);font-size:.64rem;font-weight:500;color:var(--accent-3);letter-spacing:.06em}
+        .exp-sec{background:radial-gradient(ellipse at 70% 30%,rgba(124,77,255,0.03) 0%,transparent 50%)}
+        .exp-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+        .exp-card{padding:36px 24px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);text-align:center;transition:all var(--transition);position:relative;cursor:pointer}
+        .exp-card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle,rgba(0,229,255,0.06) 0%,transparent 60%);opacity:0;transition:opacity .4s;pointer-events:none}
+        .exp-card:hover::before{opacity:1}
+        .exp-card:hover{border-color:rgba(0,229,255,0.18);transform:translateY(-10px);box-shadow:0 24px 60px rgba(0,229,255,0.08)}
+        .exp-card>*{position:relative;z-index:1}
+        .exp-ic{width:60px;height:60px;margin:0 auto 22px;border-radius:18px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);display:flex;align-items:center;justify-content:center;font-size:1.4rem;color:var(--accent-1);transition:all var(--transition)}
+        .exp-card:hover .exp-ic{background:rgba(0,229,255,0.12);transform:scale(1.12);box-shadow:0 0 25px rgba(0,229,255,0.15)}
+        .exp-nm{font-family:var(--font-heading);font-size:1.1rem;font-weight:700;color:var(--text-primary);margin-bottom:10px;line-height:1.35}
+        .exp-ds{font-size:.86rem;font-weight:400;color:var(--text-muted);line-height:1.6}
+        .reg-sec{background:radial-gradient(ellipse at 30% 70%,rgba(0,229,255,0.03) 0%,transparent 50%)}
+        .reg-layout{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+        .map-box{position:relative;padding:48px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);overflow:visible}
+        .map-svg{width:100%;height:auto}
+        .map-mk{position:absolute;width:18px;height:18px;transform:translate(-50%,-50%);cursor:pointer;z-index:5}
+        .map-mk-dot{width:10px;height:10px;background:var(--accent-1);border-radius:50%;position:absolute;top:4px;left:4px;box-shadow:0 0 12px var(--accent-1),0 0 30px rgba(0,229,255,0.3)}
+        .map-mk-ring{position:absolute;inset:0;border:1.5px solid var(--accent-1);border-radius:50%;animation:mkPulse 2s ease-out infinite}
+        @keyframes mkPulse{0%{transform:scale(1);opacity:1}100%{transform:scale(3.5);opacity:0}}
+        .map-tip{position:absolute;bottom:calc(100% + 14px);left:50%;transform:translateX(-50%) translateY(10px);padding:14px 20px;background:rgba(5,8,16,0.95);border:1px solid var(--glass-border);border-radius:var(--radius-sm);backdrop-filter:blur(24px);white-space:nowrap;opacity:0;pointer-events:none;transition:all .35s;z-index:10}
+        .map-mk:hover .map-tip{opacity:1;transform:translateX(-50%) translateY(0)}
+        .map-tip h5{font-family:var(--font-heading);font-size:1rem;font-weight:700;color:var(--text-primary);margin-bottom:3px}
+        .map-tip p{font-family:var(--font-mono);font-size:.66rem;font-weight:500;color:var(--accent-1);letter-spacing:.06em}
+        .reg-stats{display:flex;flex-direction:column;gap:20px}
+        .reg-stat{display:flex;align-items:center;gap:22px;padding:28px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition)}
+        .reg-stat:hover{border-color:rgba(0,229,255,0.15);transform:translateX(10px)}
+        .reg-stat-ic{width:56px;height:56px;flex-shrink:0;border-radius:16px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--accent-1)}
+        .reg-stat-info h4{font-family:var(--font-heading);font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:6px;line-height:1.35}
+        .reg-stat-info p{font-size:.92rem;font-weight:400;color:var(--text-secondary);line-height:1.65}
+        .skills-sec{background:radial-gradient(ellipse at 60% 40%,rgba(0,229,255,0.03) 0%,transparent 50%)}
+        .skills-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:24px}
+        .sk{display:flex;flex-direction:column;align-items:center;gap:18px;padding:32px 16px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition)}
+        .sk:hover{border-color:rgba(0,229,255,0.18);transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,229,255,0.08)}
+        .sk-circle{position:relative;width:96px;height:96px}
+        .sk-circle svg{transform:rotate(-90deg);width:96px;height:96px}
+        .sk-bg{fill:none;stroke:rgba(255,255,255,0.04);stroke-width:4.5}
+        .sk-fill{fill:none;stroke-width:4.5;stroke-linecap:round;stroke-dasharray:245;stroke-dashoffset:245;transition:stroke-dashoffset 1.8s cubic-bezier(.4,0,.2,1)}
+        .sk-fill.a1{stroke:var(--accent-1);filter:drop-shadow(0 0 8px rgba(0,229,255,0.4))}
+        .sk-fill.a2{stroke:var(--accent-2);filter:drop-shadow(0 0 8px rgba(124,77,255,0.4))}
+        .sk-fill.a3{stroke:var(--accent-3);filter:drop-shadow(0 0 8px rgba(0,230,118,0.4))}
+        .sk-pct{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-size:1.35rem;font-weight:700;color:var(--text-primary)}
+        .sk-name{font-family:var(--font-body);font-size:.78rem;font-weight:600;letter-spacing:.02em;color:var(--text-secondary);text-align:center;line-height:1.4}
+        .xp-sec{background:radial-gradient(ellipse at 40% 60%,rgba(124,77,255,0.02) 0%,transparent 50%)}
+        .xp-cards{display:flex;flex-direction:column;gap:20px}
+        .xp-card{background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);overflow:hidden;transition:all var(--transition)}
+        .xp-card:hover{border-color:rgba(0,229,255,0.12)}
+        .xp-hd{display:flex;align-items:center;justify-content:space-between;padding:30px 36px;cursor:pointer;transition:background .3s}
+        .xp-hd:hover{background:rgba(255,255,255,0.015)}
+        .xp-hd-l{display:flex;align-items:center;gap:22px}
+        .xp-ic{width:56px;height:56px;border-radius:16px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--accent-1);flex-shrink:0}
+        .xp-comp{font-family:var(--font-heading);font-size:1.4rem;font-weight:700;color:var(--text-primary);line-height:1.3}
+        .xp-role{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.06em;color:var(--accent-1);margin-top:4px}
+        .xp-dur{font-family:var(--font-mono);font-size:.72rem;font-weight:500;color:var(--text-muted);letter-spacing:.04em}
+        .xp-tgl{width:40px;height:40px;border-radius:50%;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);display:flex;align-items:center;justify-content:center;color:var(--accent-1);font-size:.8rem;transition:all .3s;cursor:pointer;flex-shrink:0}
+        .xp-card.open .xp-tgl{transform:rotate(180deg);background:var(--accent-1);color:var(--bg-primary)}
+        .xp-body{max-height:0;overflow:hidden;transition:max-height .7s cubic-bezier(.4,0,.2,1)}
+        .xp-card.open .xp-body{max-height:800px}
+        .xp-inner{padding:0 36px 36px;display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--glass-border);padding-top:28px}
+        .xp-blk h4{font-family:var(--font-mono);font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-1);margin-bottom:14px}
+        .xp-blk ul{list-style:none}
+        .xp-blk li{position:relative;padding-left:18px;font-size:.92rem;font-weight:400;line-height:1.85;color:var(--text-secondary)}
+        .xp-blk li::before{content:'';position:absolute;left:0;top:.75em;width:5px;height:5px;background:var(--accent-3);border-radius:50%}
+        .ach-sec{background:radial-gradient(ellipse at 50% 50%,rgba(0,229,255,0.04) 0%,transparent 60%)}
+        .ach-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+        .ach{padding:36px 20px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);text-align:center;transition:all var(--transition);cursor:pointer;position:relative;overflow:hidden}
+        .ach::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));opacity:0;transition:opacity .4s}
+        .ach:hover::before{opacity:1}
+        .ach:hover{border-color:rgba(0,229,255,0.18);transform:translateY(-10px) perspective(800px) rotateX(2deg);box-shadow:0 24px 60px rgba(0,229,255,0.1)}
+        .ach-emoji{font-size:2.4rem;margin-bottom:16px;display:block}
+        .ach-t{font-family:var(--font-heading);font-size:1.05rem;font-weight:700;color:var(--text-primary);margin-bottom:8px;line-height:1.35}
+        .ach-d{font-size:.82rem;font-weight:400;color:var(--text-muted);line-height:1.55}
+        .wf-sec{background:radial-gradient(ellipse at 50% 50%,rgba(124,77,255,0.03) 0%,transparent 50%)}
+        .wf-box{display:flex;align-items:center;justify-content:center;gap:0;flex-wrap:wrap;padding:48px 0}
+        .wf-step{display:flex;flex-direction:column;align-items:center;gap:14px;padding:32px 28px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition);min-width:165px;text-align:center}
+        .wf-step:hover{border-color:var(--accent-1);transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,229,255,0.08)}
+        .wf-step-n{width:34px;height:34px;border-radius:50%;background:rgba(0,229,255,0.06);border:1.5px solid rgba(0,229,255,0.15);display:flex;align-items:center;justify-content:center;font-family:var(--font-mono);font-size:.72rem;font-weight:600;color:var(--accent-1)}
+        .wf-step-ic{font-size:2rem;color:var(--accent-1)}
+        .wf-step-name{font-family:var(--font-heading);font-size:1rem;font-weight:700;color:var(--text-primary);line-height:1.35}
+        .wf-arrow{font-size:1.4rem;color:var(--accent-1);padding:0 10px;opacity:.3}
+        .edu-sec{background:radial-gradient(ellipse at 30% 70%,rgba(0,229,255,0.02) 0%,transparent 50%)}
+        .edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+        .edu-card{padding:40px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px);transition:all var(--transition);position:relative;overflow:hidden}
+        .edu-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--accent-1),var(--accent-2));transform:scaleX(0);transition:transform .5s}
+        .edu-card:hover::before{transform:scaleX(1)}
+        .edu-card:hover{border-color:rgba(0,229,255,0.15);transform:translateY(-8px);box-shadow:0 20px 50px rgba(0,229,255,0.08)}
+        .edu-ic{font-size:2.2rem;margin-bottom:22px;background:linear-gradient(135deg,var(--accent-1),var(--accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+        .edu-t{font-family:var(--font-heading);font-size:1.4rem;font-weight:700;color:var(--text-primary);margin-bottom:10px;line-height:1.3}
+        .edu-d{font-size:.95rem;font-weight:400;color:var(--text-secondary);line-height:1.7}
+        .lang-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
+        .lang-card{padding:28px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius-sm);text-align:center;transition:all var(--transition)}
+        .lang-card:hover{border-color:rgba(0,229,255,0.15);transform:translateY(-5px)}
+        .lang-nm{font-family:var(--font-heading);font-size:1.25rem;font-weight:700;color:var(--text-primary);margin-bottom:5px}
+        .lang-lv{font-family:var(--font-mono);font-size:.7rem;font-weight:500;letter-spacing:.06em;color:var(--accent-1)}
+        .ct-sec{background:radial-gradient(ellipse at 70% 30%,rgba(0,229,255,0.04) 0%,transparent 50%)}
+        .ct-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px}
+        .ct-info{display:flex;flex-direction:column;gap:20px}
+        .ct-card{display:flex;align-items:center;gap:22px;padding:28px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius-sm);backdrop-filter:blur(16px);transition:all var(--transition)}
+        .ct-card:hover{border-color:rgba(0,229,255,0.15);transform:translateX(10px)}
+        .ct-card-ic{width:52px;height:52px;flex-shrink:0;border-radius:14px;background:rgba(0,229,255,0.06);border:1px solid rgba(0,229,255,0.12);display:flex;align-items:center;justify-content:center;color:var(--accent-1);font-size:1rem}
+        .ct-card-lbl{font-family:var(--font-mono);font-size:.66rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:4px}
+        .ct-card-val{font-size:1rem;font-weight:500;color:var(--text-primary)}
+        .ct-form{padding:44px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);backdrop-filter:blur(16px)}
+        .fg{margin-bottom:22px}
+        .fl{display:block;font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);margin-bottom:10px}
+        .fi,.ft{width:100%;padding:16px 20px;background:rgba(255,255,255,0.02);border:1px solid var(--glass-border);border-radius:var(--radius-sm);color:var(--text-primary);font-family:var(--font-body);font-size:1rem;font-weight:400;transition:all var(--transition);outline:none}
+        .fi:focus,.ft:focus{border-color:var(--accent-1);box-shadow:0 0 0 3px rgba(0,229,255,0.08)}
+        .fi::placeholder,.ft::placeholder{color:var(--text-muted);font-weight:400}
+        .ft{min-height:130px;resize:vertical}
+        .fr{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+        .map-ph{margin-top:28px;height:200px;background:var(--glass);border:1px solid var(--glass-border);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+        .map-ph i{font-size:2.2rem;color:var(--accent-1);opacity:.3}
+        .map-ph span{font-family:var(--font-mono);font-size:.72rem;font-weight:500;color:var(--text-muted);letter-spacing:.06em}
+        .ft-main{position:relative;background:#030508;padding:100px 7% 30px;overflow:hidden;z-index:1}
+        .ft-wave{position:absolute;top:-1px;left:0;right:0}
+        .ft-wave svg{display:block;width:100%;height:auto}
+        .ft-content{max-width:1400px;margin:0 auto;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:60px;margin-bottom:60px}
+        .ft-quote{font-family:var(--font-heading);font-size:1.5rem;font-weight:600;font-style:italic;color:var(--text-secondary);line-height:1.65;margin-bottom:18px}
+        .ft-author{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;color:var(--accent-1)}
+        .ft-h{font-family:var(--font-heading);font-size:1.2rem;font-weight:700;color:var(--text-primary);margin-bottom:24px}
+        .ft-links{list-style:none;display:flex;flex-direction:column;gap:14px}
+        .ft-links a{font-size:.95rem;font-weight:400;color:var(--text-muted);transition:color .3s}
+        .ft-links a:hover{color:var(--accent-1)}
+        .ft-socials{display:flex;gap:14px;margin-top:10px}
+        .ft-social{width:46px;height:46px;border-radius:14px;background:var(--glass);border:1px solid var(--glass-border);display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-size:.95rem;transition:all var(--transition);cursor:pointer}
+        .ft-social:hover{border-color:var(--accent-1);color:var(--accent-1);transform:translateY(-4px);box-shadow:0 8px 25px rgba(0,229,255,0.15)}
+        .ft-bottom{max-width:1400px;margin:0 auto;padding-top:28px;border-top:1px solid var(--glass-border);display:flex;justify-content:space-between;align-items:center}
+        .ft-copy{font-family:var(--font-mono);font-size:.68rem;font-weight:400;letter-spacing:.06em;color:var(--text-muted)}
+        .btt{position:fixed;bottom:36px;right:36px;width:52px;height:52px;background:var(--glass);border:1px solid var(--glass-border);border-radius:50%;backdrop-filter:blur(20px);display:flex;align-items:center;justify-content:center;color:var(--accent-1);font-size:.95rem;cursor:pointer;z-index:99990;opacity:0;transform:translateY(20px);transition:all var(--transition)}
+        .btt.vis{opacity:1;transform:translateY(0)}
+        .btt:hover{background:var(--accent-1);color:var(--bg-primary);border-color:var(--accent-1);box-shadow:0 0 40px rgba(0,229,255,0.3)}
+        @media(max-width:1200px){.hero-inner{grid-template-columns:1fr;gap:40px}.hero-portrait{display:none}.exp-grid{grid-template-columns:repeat(3,1fr)}.skills-grid{grid-template-columns:repeat(4,1fr)}.ach-grid{grid-template-columns:repeat(3,1fr)}.dash-grid{grid-template-columns:repeat(2,1fr)}.reg-layout{grid-template-columns:1fr}.ft-content{grid-template-columns:1fr 1fr}}
+        @media(max-width:992px){.sec{padding:100px 6%}.nav{padding:18px 32px}.nav.scrolled{padding:12px 32px}.nav-links,.nav-cta{display:none}.nav-burger{display:flex}.about-grid{grid-template-columns:1fr;gap:48px}.tl::before,.tl-prog{left:28px}.tl-item{grid-template-columns:56px 1fr}.tl-dot{grid-column:1!important;margin-top:24px}.tl-item .tl-card,.tl-item:nth-child(odd) .tl-card,.tl-item:nth-child(even) .tl-card{grid-column:2;text-align:left}.tl-sp{display:none}.tl-item:nth-child(odd) .tl-tags{justify-content:flex-start}.edu-grid{grid-template-columns:1fr}.ct-grid{grid-template-columns:1fr}.xp-inner{grid-template-columns:1fr}.wf-arrow{display:none}.wf-box{gap:16px}.cur,.cur-ring{display:none}body{cursor:auto}.btn-p,.btn-o,.nav-cta,.nav-burger,.xp-hd,.xp-tgl,.tl-expand,.ft-social,.btt,.scroll-ind{cursor:pointer}}
+        @media(max-width:768px){.sec{padding:70px 5%}.sec-header{margin-bottom:56px}.hero-stats{gap:28px;flex-wrap:wrap}.hero-btns{flex-direction:column}.btn-p,.btn-o{width:100%;justify-content:center}.exp-grid{grid-template-columns:repeat(2,1fr)}.skills-grid{grid-template-columns:repeat(3,1fr)}.ach-grid{grid-template-columns:repeat(2,1fr)}.about-chips{grid-template-columns:1fr}.about-counters{grid-template-columns:1fr 1fr}.dash-grid{grid-template-columns:1fr}.reg-badges{gap:16px}.fr{grid-template-columns:1fr}.ft-content{grid-template-columns:1fr;gap:40px}.ft-bottom{flex-direction:column;gap:16px;text-align:center}.lang-grid{grid-template-columns:1fr}}
+        @media(max-width:480px){.exp-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}.ach-grid{grid-template-columns:1fr}.wf-step{min-width:100%}.hero-name{font-size:2.6rem}.ct-form{padding:24px}.tl-card{padding:22px}}
+        @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.rv,.rv-l,.rv-r{opacity:1;transform:none}}
+    </style>
+</head>
+<body>
+    <div class="loader" id="loader"><div class="loader-helix"><span></span><span></span><span></span></div><div class="loader-title">VINOD CHAVAN</div><div class="loader-bar"><i></i></div></div>
+    <div class="cur" id="curDot"></div>
+    <div class="cur-ring" id="curRing"></div>
+    <div class="scr" id="scrBar"></div>
+    <div class="bg-mesh"><div class="mesh-orb"></div><div class="mesh-orb"></div><div class="mesh-orb"></div></div>
+
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav-logo"><em>V</em>C</a>
+        <ul class="nav-links"><li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#contact">Contact</a></li></ul>
+        <a href="#contact" class="nav-cta">Get in Touch</a>
+        <div class="nav-burger" id="burger"><span></span><span></span><span></span></div>
+    </nav>
+    <div class="mob" id="mob"><a href="#about" onclick="cm()">About</a><a href="#journey" onclick="cm()">Journey</a><a href="#dashboard" onclick="cm()">Dashboard</a><a href="#expertise" onclick="cm()">Expertise</a><a href="#skills" onclick="cm()">Skills</a><a href="#experience" onclick="cm()">Experience</a><a href="#contact" onclick="cm()">Contact</a></div>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <canvas class="hero-canvas" id="heroCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="fl-icons" id="flIcons"></div>
+        <div class="hero-inner">
+            <div class="hero-text">
+                <div class="hero-tag rv"><i class="fas fa-circle" style="font-size:6px"></i> Available for Consultation</div>
+                <h1 class="hero-name rv">VINOD CHAVAN</h1>
+                <span class="hero-role accent rv">Senior Manager</span>
+                <span class="hero-role rv">Quality Control</span>
+                <span class="hero-role rv">Stability &amp; Analytical Compliance</span>
+                <div class="hero-tw"><span class="hero-tw-text" id="twText"></span><span class="tw-cursor"></span></div>
+                <div class="hero-stats rv">
+                    <div><div class="h-stat-num">22+</div><div class="h-stat-lbl">Years in Pharma</div></div>
+                    <div><div class="h-stat-num">114</div><div class="h-stat-lbl">Professionals Led</div></div>
+                    <div><div class="h-stat-num">5+</div><div class="h-stat-lbl">Regulatory Bodies</div></div>
+                </div>
+                <div class="hero-btns rv">
+                    <a href="#experience" class="btn-p mag"><span>View Experience</span><i class="fas fa-arrow-right"></i></a>
+                    <a href="#contact" class="btn-o mag"><i class="fas fa-download"></i><span>Resume</span></a>
+                    <a href="#contact" class="btn-o mag"><i class="fas fa-envelope"></i><span>Contact</span></a>
+                </div>
+            </div>
+            <div class="hero-portrait">
+                <div class="port-frame">
+                    <img src="https://i.ibb.co/RpTyCvx0/vcc.jpg" alt="Vinod Chavan — Senior Manager Quality Control" loading="eager">
+                </div>
+                <div class="port-badge"><i class="fas fa-flask"></i>Quality First</div>
+                <div class="port-badge"><i class="fas fa-shield-halved"></i>Compliance Driven</div>
+            </div>
+        </div>
+        <div class="scroll-ind" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})"><span>Scroll</span><div class="scroll-line"></div></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="sec about" id="about">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">About Me</div><h2 class="sec-title">Two Decades of <span>Pharmaceutical Excellence</span></h2><div class="bar"></div></div>
+            <div class="about-grid">
+                <div class="about-story">
+                    <p class="rv">With over <strong>22 years of dedicated experience</strong> in the pharmaceutical industry, I have built a career centered on quality, compliance, and leadership. My journey began as a QC Analyst and has evolved into senior management roles where I lead large teams and drive quality culture across organizations.</p>
+                    <p class="rv">I specialize in <strong>Quality Control operations, Stability Studies, Analytical Method Transfer, Cleaning Validation,</strong> and <strong>Data Integrity</strong> &mdash; ensuring every product meets the highest standards of safety and efficacy before reaching patients worldwide.</p>
+                    <p class="rv">My regulatory experience spans <strong>US FDA, MHRA, WHO,</strong> and <strong>ANVISA</strong> inspections, where I have consistently maintained a <strong>100% audit readiness record</strong>. I am passionate about building high-performing teams and driving continuous improvement.</p>
+                    <div class="about-chips rv"><div class="chip"><i class="fas fa-microscope"></i><span>Quality Control</span></div><div class="chip"><i class="fas fa-chart-line"></i><span>Stability Studies</span></div><div class="chip"><i class="fas fa-shield-halved"></i><span>Regulatory Excellence</span></div><div class="chip"><i class="fas fa-database"></i><span>Data Integrity</span></div><div class="chip"><i class="fas fa-users"></i><span>Team Leadership</span></div><div class="chip"><i class="fas fa-rotate"></i><span>Continuous Improvement</span></div></div>
+                </div>
+                <div class="about-counters">
+                    <div class="cnt rv"><div class="cnt-icon"><i class="fas fa-calendar-check"></i></div><div class="cnt-num" data-t="22">0</div><div class="cnt-lbl">Years Experience</div></div>
+                    <div class="cnt rv"><div class="cnt-icon"><i class="fas fa-users"></i></div><div class="cnt-num" data-t="114">0</div><div class="cnt-lbl">Professionals Led</div></div>
+                    <div class="cnt rv"><div class="cnt-icon"><i class="fas fa-globe"></i></div><div class="cnt-num" data-t="5">0</div><div class="cnt-lbl">Regulatory Agencies</div></div>
+                    <div class="cnt rv"><div class="cnt-icon"><i class="fas fa-flask-vial"></i></div><div class="cnt-num" data-t="10000" data-k="1">0</div><div class="cnt-lbl">Quality Tests Reviewed</div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="sec tl-sec" id="journey">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Professional Journey</div><h2 class="sec-title">A Career Built on <span>Quality &amp; Leadership</span></h2><div class="bar"></div><p class="sec-sub">From QC Analyst to Senior Manager &mdash; a trajectory defined by growth, impact, and unwavering commitment to pharmaceutical excellence.</p></div>
+            <div class="tl">
+                <div class="tl-prog" id="tlProg"></div>
+                <div class="tl-item rv"><div class="tl-card"><div class="tl-dur">2022 &mdash; Present</div><div class="tl-role">Senior Manager</div><div class="tl-comp">Rubicon Research Ltd.</div><div class="tl-desc">Leading QC operations with strategic oversight of stability programs, analytical compliance, and cross-functional quality initiatives.</div><div class="tl-tags"><span class="tl-tag">Stability</span><span class="tl-tag">Data Integrity</span><span class="tl-tag">Leadership</span></div><button class="tl-expand" onclick="tlexp(this)">View Details <i class="fas fa-chevron-down"></i></button><div class="tl-det"><div class="tl-det-inner"><ul><li>Managing end-to-end QC operations for multiple product lines</li><li>Leading stability studies program for global regulatory submissions</li><li>Ensuring data integrity compliance across electronic systems</li><li>Mentoring and developing 30+ QC professionals</li><li>Successful handling of regulatory inspections (US FDA, ANVISA)</li></ul></div></div></div><div class="tl-dot act"></div><div class="tl-sp"></div></div>
+                <div class="tl-item rv"><div class="tl-sp"></div><div class="tl-dot"></div><div class="tl-card"><div class="tl-dur">2015 &mdash; 2022</div><div class="tl-role">Second-Line QC Head</div><div class="tl-comp">Zydus Cadila (Zydus Lifesciences)</div><div class="tl-desc">Directed second-line QC operations, overseeing analytical method transfers, cleaning validation, and regulatory compliance for international markets.</div><div class="tl-tags"><span class="tl-tag">Method Transfer</span><span class="tl-tag">Cleaning Validation</span><span class="tl-tag">CAPA</span></div><button class="tl-expand" onclick="tlexp(this)">View Details <i class="fas fa-chevron-down"></i></button><div class="tl-det"><div class="tl-det-inner"><ul><li>Managed a team of 114 QC professionals across multiple shifts</li><li>Successfully led US FDA, MHRA, and WHO inspections</li><li>Implemented robust CAPA systems reducing deviations by 40%</li><li>Established analytical method transfer protocols for 200+ products</li></ul></div></div></div></div>
+                <div class="tl-item rv"><div class="tl-card"><div class="tl-dur">2010 &mdash; 2015</div><div class="tl-role">Section Head</div><div class="tl-comp">Glenmark Pharmaceuticals</div><div class="tl-desc">Led QC section operations with focus on analytical testing, method validation, and regulatory compliance for domestic and export markets.</div><div class="tl-tags"><span class="tl-tag">Analytical Testing</span><span class="tl-tag">Validation</span><span class="tl-tag">Compliance</span></div><button class="tl-expand" onclick="tlexp(this)">View Details <i class="fas fa-chevron-down"></i></button><div class="tl-det"><div class="tl-det-inner"><ul><li>Supervised analytical testing for 150+ pharmaceutical products</li><li>Coordinated method validation and verification studies</li><li>Participated in multiple successful regulatory audits</li></ul></div></div></div><div class="tl-dot"></div><div class="tl-sp"></div></div>
+                <div class="tl-item rv"><div class="tl-sp"></div><div class="tl-dot"></div><div class="tl-card"><div class="tl-dur">2006 &mdash; 2010</div><div class="tl-role">QC Analyst</div><div class="tl-comp">Unichem Laboratories</div><div class="tl-desc">Performed analytical testing and quality control operations, building foundational expertise in pharmaceutical testing methodologies.</div><div class="tl-tags"><span class="tl-tag">HPLC</span><span class="tl-tag">Dissolution</span><span class="tl-tag">Documentation</span></div><button class="tl-expand" onclick="tlexp(this)">View Details <i class="fas fa-chevron-down"></i></button><div class="tl-det"><div class="tl-det-inner"><ul><li>Conducted analytical testing using HPLC, GC, UV-Vis, and dissolution</li><li>Maintained compliance with GLP and GMP requirements</li></ul></div></div></div></div>
+                <div class="tl-item rv"><div class="tl-card"><div class="tl-dur">2002 &mdash; 2006</div><div class="tl-role">QC Analyst</div><div class="tl-comp">USV Ltd.</div><div class="tl-desc">Started the professional journey in quality control, developing core competencies in pharmaceutical analytical techniques and documentation.</div><div class="tl-tags"><span class="tl-tag">Wet Chemistry</span><span class="tl-tag">Instrumentation</span><span class="tl-tag">GLP</span></div><button class="tl-expand" onclick="tlexp(this)">View Details <i class="fas fa-chevron-down"></i></button><div class="tl-det"><div class="tl-det-inner"><ul><li>Performed wet chemistry and instrumental analysis</li><li>Gained expertise in pharmacopoeial testing methods</li></ul></div></div></div><div class="tl-dot"></div><div class="tl-sp"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section class="sec dash-sec" id="dashboard">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Leadership Dashboard</div><h2 class="sec-title">Impact by the <span>Numbers</span></h2><div class="bar"></div></div>
+            <div class="dash-grid">
+                <div class="dash-card rv"><div class="dash-ic"><i class="fas fa-calendar-check"></i></div><div class="dash-num">22+</div><div class="dash-lbl">Years Experience</div></div>
+                <div class="dash-card rv"><div class="dash-ic"><i class="fas fa-users-gear"></i></div><div class="dash-num">114</div><div class="dash-lbl">Professionals Managed</div></div>
+                <div class="dash-card rv"><div class="dash-ic"><i class="fas fa-clipboard-check"></i></div><div class="dash-num">100%</div><div class="dash-lbl">Audit Readiness</div></div>
+                <div class="dash-card rv"><div class="dash-ic"><i class="fas fa-award"></i></div><div class="dash-num">Zero</div><div class="dash-lbl">Critical Observations</div></div>
+            </div>
+            <div class="reg-badges rv"><div class="reg-badge"><div class="reg-badge-ic">FDA</div><div class="reg-badge-name">US FDA</div><div class="reg-badge-st">Compliant</div></div><div class="reg-badge"><div class="reg-badge-ic">MH</div><div class="reg-badge-name">MHRA</div><div class="reg-badge-st">Compliant</div></div><div class="reg-badge"><div class="reg-badge-ic">WH</div><div class="reg-badge-name">WHO</div><div class="reg-badge-st">Prequalified</div></div><div class="reg-badge"><div class="reg-badge-ic">AN</div><div class="reg-badge-name">ANVISA</div><div class="reg-badge-st">Approved</div></div></div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="sec exp-sec" id="expertise">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Core Expertise</div><h2 class="sec-title">Areas of <span>Specialization</span></h2><div class="bar"></div><p class="sec-sub">Deep domain expertise across the pharmaceutical quality ecosystem.</p></div>
+            <div class="exp-grid">
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-microscope"></i></div><div class="exp-nm">Quality Control</div><div class="exp-ds">End-to-end QC operations management for pharmaceutical products</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-clock-rotate-left"></i></div><div class="exp-nm">Stability Studies</div><div class="exp-ds">ICH-compliant stability programs for global regulatory submissions</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-arrow-right-arrow-left"></i></div><div class="exp-nm">Method Transfer</div><div class="exp-ds">Successful transfer protocols across sites and laboratories</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-broom"></i></div><div class="exp-nm">Cleaning Validation</div><div class="exp-ds">Validated cleaning procedures ensuring cross-contamination prevention</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-database"></i></div><div class="exp-nm">Data Integrity</div><div class="exp-ds">ALCOA+ principles implementation across QC operations</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-rotate"></i></div><div class="exp-nm">CAPA</div><div class="exp-ds">Root cause analysis and corrective/preventive action systems</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-triangle-exclamation"></i></div><div class="exp-nm">Risk Management</div><div class="exp-ds">ICH Q9-based risk assessment and mitigation strategies</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-network-wired"></i></div><div class="exp-nm">LIMS</div><div class="exp-ds">Laboratory Information Management System administration</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-list-check"></i></div><div class="exp-nm">TrackWise</div><div class="exp-ds">Quality management system for deviations and change control</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-file-shield"></i></div><div class="exp-nm">21 CFR Part 11</div><div class="exp-ds">Electronic records and signatures compliance</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-gavel"></i></div><div class="exp-nm">Regulatory Compliance</div><div class="exp-ds">FDA, MHRA, WHO, ANVISA inspection readiness</div></div>
+                <div class="exp-card rv"><div class="exp-ic"><i class="fas fa-laptop-code"></i></div><div class="exp-nm">Electronic Data Review</div><div class="exp-ds">System-based data review and audit trail management</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REGULATORY MAP -->
+    <section class="sec reg-sec" id="regulatory">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Regulatory Excellence</div><h2 class="sec-title">Global <span>Compliance</span> Experience</h2><div class="bar"></div></div>
+            <div class="reg-layout">
+                <div class="map-box rv-l">
+                    <svg class="map-svg" viewBox="0 0 800 400" fill="none"><path d="M120,120 Q140,80 180,90 Q200,70 220,80 Q240,60 280,70 Q300,80 320,75 Q340,85 360,80 Q380,90 400,85 Q420,70 440,80 Q460,75 480,85 Q500,80 520,90 Q540,85 560,95 Q580,90 600,100 Q620,95 640,105 Q660,100 680,110" stroke="rgba(0,229,255,0.12)" stroke-width="1" fill="none"/><path d="M100,160 Q120,140 160,150 Q180,130 200,140 Q220,150 260,145 Q280,135 300,140 Q340,130 380,135 Q400,140 420,130 Q460,125 500,135 Q520,130 540,140 Q560,135 580,145 Q600,140 640,150 Q660,145 680,155" stroke="rgba(0,229,255,0.1)" stroke-width="1" fill="none"/><path d="M130,200 Q150,180 190,190 Q220,175 260,185 Q290,170 330,180 Q370,175 400,180 Q440,170 480,175 Q510,180 540,170 Q570,175 600,185 Q630,180 660,190" stroke="rgba(0,229,255,0.08)" stroke-width="1" fill="none"/><ellipse cx="200" cy="140" rx="80" ry="50" fill="rgba(0,229,255,0.03)" stroke="rgba(0,229,255,0.08)" stroke-width="0.5"/><ellipse cx="400" cy="130" rx="100" ry="60" fill="rgba(0,229,255,0.03)" stroke="rgba(0,229,255,0.08)" stroke-width="0.5"/><ellipse cx="600" cy="160" rx="90" ry="70" fill="rgba(0,229,255,0.03)" stroke="rgba(0,229,255,0.08)" stroke-width="0.5"/><ellipse cx="300" cy="260" rx="60" ry="40" fill="rgba(0,229,255,0.03)" stroke="rgba(0,229,255,0.08)" stroke-width="0.5"/><line x1="0" y1="200" x2="800" y2="200" stroke="rgba(0,229,255,0.04)" stroke-width="0.5" stroke-dasharray="4 4"/><line x1="400" y1="0" x2="400" y2="400" stroke="rgba(0,229,255,0.04)" stroke-width="0.5" stroke-dasharray="4 4"/></svg>
+                    <div class="map-mk" style="left:22%;top:32%"><div class="map-mk-dot"></div><div class="map-mk-ring"></div><div class="map-tip"><h5>US FDA</h5><p>United States</p></div></div>
+                    <div class="map-mk" style="left:46%;top:25%"><div class="map-mk-dot"></div><div class="map-mk-ring"></div><div class="map-tip"><h5>MHRA</h5><p>United Kingdom</p></div></div>
+                    <div class="map-mk" style="left:28%;top:65%"><div class="map-mk-dot"></div><div class="map-mk-ring"></div><div class="map-tip"><h5>ANVISA</h5><p>Brazil</p></div></div>
+                    <div class="map-mk" style="left:55%;top:40%"><div class="map-mk-dot"></div><div class="map-mk-ring"></div><div class="map-tip"><h5>WHO</h5><p>Global</p></div></div>
+                </div>
+                <div class="reg-stats">
+                    <div class="reg-stat rv-r"><div class="reg-stat-ic"><i class="fas fa-flag-usa"></i></div><div class="reg-stat-info"><h4>US FDA Inspections</h4><p>Successfully managed multiple FDA inspections with zero 483 observations at manufacturing facilities.</p></div></div>
+                    <div class="reg-stat rv-r"><div class="reg-stat-ic"><i class="fas fa-landmark"></i></div><div class="reg-stat-info"><h4>MHRA Compliance</h4><p>Maintained MHRA compliance standards with consistent satisfactory audit outcomes for UK market products.</p></div></div>
+                    <div class="reg-stat rv-r"><div class="reg-stat-ic"><i class="fas fa-earth-americas"></i></div><div class="reg-stat-info"><h4>WHO Prequalification</h4><p>Contributed to WHO prequalification requirements ensuring global health product quality standards.</p></div></div>
+                    <div class="reg-stat rv-r"><div class="reg-stat-ic"><i class="fas fa-certificate"></i></div><div class="reg-stat-info"><h4>ANVISA Approval</h4><p>Achieved ANVISA approval for Brazilian market through rigorous quality compliance and documentation.</p></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="sec skills-sec" id="skills">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Skills &amp; Competencies</div><h2 class="sec-title">Expertise at a <span>Glance</span></h2><div class="bar"></div></div>
+            <div class="skills-grid">
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a1" cx="48" cy="48" r="39" data-p="95"/></svg><div class="sk-pct">95%</div></div><div class="sk-name">Leadership</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a2" cx="48" cy="48" r="39" data-p="98"/></svg><div class="sk-pct">98%</div></div><div class="sk-name">Quality Assurance</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a3" cx="48" cy="48" r="39" data-p="94"/></svg><div class="sk-pct">94%</div></div><div class="sk-name">Method Validation</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a1" cx="48" cy="48" r="39" data-p="96"/></svg><div class="sk-pct">96%</div></div><div class="sk-name">Stability Studies</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a2" cx="48" cy="48" r="39" data-p="92"/></svg><div class="sk-pct">92%</div></div><div class="sk-name">Risk Management</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a3" cx="48" cy="48" r="39" data-p="95"/></svg><div class="sk-pct">95%</div></div><div class="sk-name">Regulatory Knowledge</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a1" cx="48" cy="48" r="39" data-p="96"/></svg><div class="sk-pct">96%</div></div><div class="sk-name">Team Management</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a2" cx="48" cy="48" r="39" data-p="97"/></svg><div class="sk-pct">97%</div></div><div class="sk-name">Analytical Testing</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a3" cx="48" cy="48" r="39" data-p="90"/></svg><div class="sk-pct">90%</div></div><div class="sk-name">Training &amp; Coaching</div></div>
+                <div class="sk rv"><div class="sk-circle"><svg viewBox="0 0 96 96"><circle class="sk-bg" cx="48" cy="48" r="39"/><circle class="sk-fill a1" cx="48" cy="48" r="39" data-p="98"/></svg><div class="sk-pct">98%</div></div><div class="sk-name">Compliance</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="sec xp-sec" id="experience">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Detailed Experience</div><h2 class="sec-title">Professional <span>Milestones</span></h2><div class="bar"></div></div>
+            <div class="xp-cards">
+                <div class="xp-card rv"><div class="xp-hd" onclick="xptgl(this)"><div class="xp-hd-l"><div class="xp-ic"><i class="fas fa-flask"></i></div><div><div class="xp-comp">Rubicon Research Ltd.</div><div class="xp-role">Senior Manager &mdash; Quality Control</div></div></div><div style="display:flex;align-items:center;gap:20px"><div class="xp-dur">2022 &mdash; Present</div><div class="xp-tgl"><i class="fas fa-chevron-down"></i></div></div></div><div class="xp-body"><div class="xp-inner"><div class="xp-blk"><h4>Responsibilities</h4><ul><li>Strategic leadership of QC department operations</li><li>Stability program management and ICH compliance</li><li>Data integrity governance and electronic systems oversight</li><li>Regulatory inspection preparedness and coordination</li></ul></div><div class="xp-blk"><h4>Key Achievements</h4><ul><li>Zero critical findings in regulatory inspections</li><li>Implemented electronic data review system</li><li>Reduced deviation turnaround time by 35%</li><li>Developed high-performance QC team of 30+</li></ul></div></div></div></div>
+                <div class="xp-card rv"><div class="xp-hd" onclick="xptgl(this)"><div class="xp-hd-l"><div class="xp-ic"><i class="fas fa-building"></i></div><div><div class="xp-comp">Zydus Cadila</div><div class="xp-role">Second-Line QC Head</div></div></div><div style="display:flex;align-items:center;gap:20px"><div class="xp-dur">2015 &mdash; 2022</div><div class="xp-tgl"><i class="fas fa-chevron-down"></i></div></div></div><div class="xp-body"><div class="xp-inner"><div class="xp-blk"><h4>Responsibilities</h4><ul><li>Managed 114-member QC team across multiple shifts</li><li>Analytical method transfer coordination across sites</li><li>Cleaning validation program leadership</li><li>CAPA system management and root cause investigations</li></ul></div><div class="xp-blk"><h4>Key Achievements</h4><ul><li>Led successful US FDA, MHRA, and WHO inspections</li><li>Implemented CAPA system reducing deviations by 40%</li><li>Established method transfer protocols for 200+ products</li><li>Championed data integrity across all QC laboratories</li></ul></div></div></div></div>
+                <div class="xp-card rv"><div class="xp-hd" onclick="xptgl(this)"><div class="xp-hd-l"><div class="xp-ic"><i class="fas fa-industry"></i></div><div><div class="xp-comp">Glenmark Pharmaceuticals</div><div class="xp-role">Section Head &mdash; QC</div></div></div><div style="display:flex;align-items:center;gap:20px"><div class="xp-dur">2010 &mdash; 2015</div><div class="xp-tgl"><i class="fas fa-chevron-down"></i></div></div></div><div class="xp-body"><div class="xp-inner"><div class="xp-blk"><h4>Responsibilities</h4><ul><li>Section-level QC operations management</li><li>Analytical method validation and verification</li><li>SOP development and team training</li></ul></div><div class="xp-blk"><h4>Key Achievements</h4><ul><li>Supervised testing for 150+ products</li><li>Multiple successful regulatory audit outcomes</li><li>Developed comprehensive training curriculum</li></ul></div></div></div></div>
+                <div class="xp-card rv"><div class="xp-hd" onclick="xptgl(this)"><div class="xp-hd-l"><div class="xp-ic"><i class="fas fa-vial"></i></div><div><div class="xp-comp">Unichem Laboratories</div><div class="xp-role">QC Analyst</div></div></div><div style="display:flex;align-items:center;gap:20px"><div class="xp-dur">2006 &mdash; 2010</div><div class="xp-tgl"><i class="fas fa-chevron-down"></i></div></div></div><div class="xp-body"><div class="xp-inner"><div class="xp-blk"><h4>Responsibilities</h4><ul><li>Analytical testing using HPLC, GC, UV-Vis</li><li>Raw material and finished product analysis</li><li>GLP and GMP compliance adherence</li></ul></div><div class="xp-blk"><h4>Key Achievements</h4><ul><li>Built strong analytical testing foundation</li><li>Consistent accuracy in analytical results</li><li>Recognition for documentation excellence</li></ul></div></div></div></div>
+                <div class="xp-card rv"><div class="xp-hd" onclick="xptgl(this)"><div class="xp-hd-l"><div class="xp-ic"><i class="fas fa-capsules"></i></div><div><div class="xp-comp">USV Ltd.</div><div class="xp-role">QC Analyst</div></div></div><div style="display:flex;align-items:center;gap:20px"><div class="xp-dur">2002 &mdash; 2006</div><div class="xp-tgl"><i class="fas fa-chevron-down"></i></div></div></div><div class="xp-body"><div class="xp-inner"><div class="xp-blk"><h4>Responsibilities</h4><ul><li>Wet chemistry and instrumental analysis</li><li>Pharmacopoeial testing methods</li><li>Documentation and record keeping</li></ul></div><div class="xp-blk"><h4>Key Achievements</h4><ul><li>Foundation in pharmaceutical quality systems</li><li>Proficiency in multiple analytical techniques</li><li>Strong GLP documentation practices</li></ul></div></div></div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section class="sec ach-sec" id="achievements">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Achievements</div><h2 class="sec-title">Milestones &amp; <span>Recognition</span></h2><div class="bar"></div></div>
+            <div class="ach-grid">
+                <div class="ach rv"><span class="ach-emoji">&#127942;</span><div class="ach-t">22+ Years</div><div class="ach-d">Two decades of pharmaceutical industry excellence</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128101;</span><div class="ach-t">QC Head</div><div class="ach-d">Second-Line QC Head managing 114 professionals</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128300;</span><div class="ach-t">Global Audits</div><div class="ach-d">Multiple successful international regulatory audits</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128737;</span><div class="ach-t">Data Integrity</div><div class="ach-d">Excellence in data integrity governance and compliance</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128203;</span><div class="ach-t">Regulatory</div><div class="ach-d">FDA, MHRA, WHO, and ANVISA compliance leader</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#9203;</span><div class="ach-t">Stability</div><div class="ach-d">Comprehensive stability program leadership</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128260;</span><div class="ach-t">Method Transfer</div><div class="ach-d">Expert in analytical method transfer across sites</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#128200;</span><div class="ach-t">CAPA</div><div class="ach-d">40% deviation reduction through CAPA excellence</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#127891;</span><div class="ach-t">Training</div><div class="ach-d">Comprehensive training and mentoring programs</div></div>
+                <div class="ach rv"><span class="ach-emoji">&#10024;</span><div class="ach-t">100% Ready</div><div class="ach-d">Consistent 100% audit readiness record</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WORKFLOW -->
+    <section class="sec wf-sec" id="workflow">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Industry Expertise</div><h2 class="sec-title">Pharmaceutical Quality <span>Workflow</span></h2><div class="bar"></div><p class="sec-sub">End-to-end understanding of the pharmaceutical manufacturing quality lifecycle.</p></div>
+            <div class="wf-box rv">
+                <div class="wf-step"><div class="wf-step-n">01</div><div class="wf-step-ic"><i class="fas fa-boxes-stacked"></i></div><div class="wf-step-name">Raw Materials</div></div><div class="wf-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="wf-step"><div class="wf-step-n">02</div><div class="wf-step-ic"><i class="fas fa-microscope"></i></div><div class="wf-step-name">Quality Testing</div></div><div class="wf-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="wf-step"><div class="wf-step-n">03</div><div class="wf-step-ic"><i class="fas fa-check-double"></i></div><div class="wf-step-name">Validation</div></div><div class="wf-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="wf-step"><div class="wf-step-n">04</div><div class="wf-step-ic"><i class="fas fa-clock-rotate-left"></i></div><div class="wf-step-name">Stability</div></div><div class="wf-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="wf-step"><div class="wf-step-n">05</div><div class="wf-step-ic"><i class="fas fa-file-shield"></i></div><div class="wf-step-name">Regulatory Review</div></div><div class="wf-arrow"><i class="fas fa-chevron-right"></i></div>
+                <div class="wf-step"><div class="wf-step-n">06</div><div class="wf-step-ic"><i class="fas fa-certificate"></i></div><div class="wf-step-name">Product Release</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="sec edu-sec" id="education">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Education &amp; Languages</div><h2 class="sec-title">Academic <span>Foundation</span></h2><div class="bar"></div></div>
+            <div class="edu-grid">
+                <div class="edu-card rv"><div class="edu-ic"><i class="fas fa-graduation-cap"></i></div><div class="edu-t">Post Graduate in Organic Chemistry</div><div class="edu-d">Advanced studies in organic chemistry with specialization in pharmaceutical applications and analytical methodologies.</div></div>
+                <div class="edu-card rv"><div class="edu-ic"><i class="fas fa-book-open"></i></div><div class="edu-t">B.Sc. Science</div><div class="edu-d">Bachelor of Science with strong foundation in chemistry, biology, and analytical sciences.</div></div>
+                <div class="edu-card rv"><div class="edu-ic"><i class="fas fa-certificate"></i></div><div class="edu-t">Professional Development</div><div class="edu-d">Continuous learning through industry conferences, regulatory updates, and quality management certifications.</div></div>
+            </div>
+            <div class="lang-grid">
+                <div class="lang-card rv"><div class="lang-nm">English</div><div class="lang-lv">Professional Proficiency</div></div>
+                <div class="lang-card rv"><div class="lang-nm">Hindi</div><div class="lang-lv">Native Proficiency</div></div>
+                <div class="lang-card rv"><div class="lang-nm">Marathi</div><div class="lang-lv">Native Proficiency</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="sec ct-sec" id="contact">
+        <div class="sec-inner">
+            <div class="sec-header rv"><div class="sec-label">Get in Touch</div><h2 class="sec-title">Let's <span>Connect</span></h2><div class="bar"></div><p class="sec-sub">Open to consulting opportunities, leadership roles, and industry collaborations in pharmaceutical quality.</p></div>
+            <div class="ct-grid">
+                <div class="ct-info">
+                    <div class="ct-card rv-l"><div class="ct-card-ic"><i class="fas fa-phone"></i></div><div><div class="ct-card-lbl">Phone</div><div class="ct-card-val">+91 98907 57745</div></div></div>
+                    <div class="ct-card rv-l"><div class="ct-card-ic"><i class="fas fa-envelope"></i></div><div><div class="ct-card-lbl">Email</div><div class="ct-card-val">vinod.chavan@email.com</div></div></div>
+                    <div class="ct-card rv-l"><div class="ct-card-ic"><i class="fas fa-location-dot"></i></div><div><div class="ct-card-lbl">Location</div><div class="ct-card-val">Mumbai, Maharashtra, India</div></div></div>
+                    <div class="ct-card rv-l"><div class="ct-card-ic"><i class="fab fa-linkedin-in"></i></div><div><div class="ct-card-lbl">LinkedIn</div><div class="ct-card-val">linkedin.com/in/vinodchavan</div></div></div>
+                    <div class="map-ph rv-l"><i class="fas fa-map-marked-alt"></i><span>Mumbai, Maharashtra, India</span></div>
+                </div>
+                <div class="ct-form rv-r" role="form" aria-label="Contact form">
+                    <div class="fr">
+                        <div class="fg"><label class="fl">First Name</label><input type="text" class="fi" id="waFirstName" placeholder="Your first name"></div>
+                        <div class="fg"><label class="fl">Last Name</label><input type="text" class="fi" id="waLastName" placeholder="Your last name"></div>
+                    </div>
+                    <div class="fg"><label class="fl">Email Address</label><input type="email" class="fi" id="waEmail" placeholder="your@email.com"></div>
+                    <div class="fg"><label class="fl">Subject</label><input type="text" class="fi" id="waSubject" placeholder="How can I help?"></div>
+                    <div class="fg"><label class="fl">Message</label><textarea class="ft" id="waMessage" placeholder="Your message..."></textarea></div>
+                    <button type="button" class="btn-p mag" style="width:100%;justify-content:center" id="waSendBtn"><span><i class="fab fa-whatsapp" style="margin-right:8px;font-size:1rem"></i>Send via WhatsApp</span><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="ft-main">
+        <div class="ft-wave"><svg viewBox="0 0 1440 80" fill="none" preserveAspectRatio="none"><path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,50 1440,40 L1440,0 L0,0 Z" fill="var(--bg-primary)"/></svg></div>
+        <div class="ft-content">
+            <div><p class="ft-quote">"Quality means doing it right when no one is looking."</p><p class="ft-author">&mdash; Henry Ford</p></div>
+            <div><h4 class="ft-h">Quick Links</h4><ul class="ft-links"><li><a href="#about">About</a></li><li><a href="#journey">Journey</a></li><li><a href="#expertise">Expertise</a></li><li><a href="#skills">Skills</a></li><li><a href="#contact">Contact</a></li></ul></div>
+            <div><h4 class="ft-h">Connect</h4><div class="ft-socials"><a href="#" class="ft-social"><i class="fab fa-linkedin-in"></i></a><a href="#" class="ft-social"><i class="fas fa-envelope"></i></a><a href="#" class="ft-social"><i class="fas fa-phone"></i></a></div></div>
+        </div>
+        <div class="ft-bottom"><span class="ft-copy">&copy; 2025 Vinod Chavan. All rights reserved.</span><span class="ft-copy">Senior Manager &mdash; Pharmaceutical Quality Control</span></div>
+    </footer>
+    <button class="btt" id="btt" onclick="window.scrollTo({top:0,behavior:'smooth'})"><i class="fas fa-chevron-up"></i></button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script>
+    (function(){
+        'use strict';
+        window.addEventListener('load',function(){setTimeout(function(){document.getElementById('loader').classList.add('done');initAnims()},2400)});
+        var dot=document.getElementById('curDot'),ring=document.getElementById('curRing'),mx=0,my=0,rx=0,ry=0;
+        document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;dot.style.left=mx+'px';dot.style.top=my+'px'});
+        function animRing(){rx+=(mx-rx)*.1;ry+=(my-ry)*.1;ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animRing)}animRing();
+        document.querySelectorAll('a,button,.exp-card,.cnt,.dash-card,.ach,.wf-step,.sk,.reg-badge,.chip,.xp-hd,.edu-card,.lang-card,.ct-card,.reg-stat,.tl-card,.ft-social').forEach(function(el){el.addEventListener('mouseenter',function(){dot.classList.add('hover');ring.classList.add('hover')});el.addEventListener('mouseleave',function(){dot.classList.remove('hover');ring.classList.remove('hover')})});
+        var hCanvas=document.getElementById('heroCanvas'),scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(75,innerWidth/innerHeight,0.1,1000),renderer=new THREE.WebGLRenderer({canvas:hCanvas,alpha:true,antialias:true});
+        renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+        var pc=200,pos=new Float32Array(pc*3),vels=[];
+        for(var i=0;i<pc;i++){pos[i*3]=(Math.random()-.5)*22;pos[i*3+1]=(Math.random()-.5)*22;pos[i*3+2]=(Math.random()-.5)*22;vels.push({x:(Math.random()-.5)*.004,y:(Math.random()-.5)*.004,z:(Math.random()-.5)*.004})}
+        var pg=new THREE.BufferGeometry();pg.setAttribute('position',new THREE.BufferAttribute(pos,3));
+        var pm=new THREE.PointsMaterial({color:0x00e5ff,size:0.07,transparent:true,opacity:.65,blending:THREE.AdditiveBlending});
+        var pts=new THREE.Points(pg,pm);scene.add(pts);
+        var lp=new Float32Array(pc*pc*6),lg=new THREE.BufferGeometry();lg.setAttribute('position',new THREE.BufferAttribute(lp,3));
+        var lm=new THREE.LineBasicMaterial({color:0x7c4dff,transparent:true,opacity:.04,blending:THREE.AdditiveBlending});
+        var lns=new THREE.LineSegments(lg,lm);scene.add(lns);camera.position.z=10;var m3={x:0,y:0};
+        document.addEventListener('mousemove',function(e){m3.x=(e.clientX/innerWidth-.5)*2;m3.y=-(e.clientY/innerHeight-.5)*2});
+        function animT(){requestAnimationFrame(animT);var p=pg.attributes.position.array;for(var i=0;i<pc;i++){p[i*3]+=vels[i].x;p[i*3+1]+=vels[i].y;p[i*3+2]+=vels[i].z;if(Math.abs(p[i*3])>11)vels[i].x*=-1;if(Math.abs(p[i*3+1])>11)vels[i].y*=-1;if(Math.abs(p[i*3+2])>11)vels[i].z*=-1}pg.attributes.position.needsUpdate=true;var ll=lg.attributes.position.array,li=0;for(var i=0;i<pc;i++){for(var j=i+1;j<pc;j++){var dx=p[i*3]-p[j*3],dy=p[i*3+1]-p[j*3+1],dz=p[i*3+2]-p[j*3+2];if(Math.sqrt(dx*dx+dy*dy+dz*dz)<3&&li<lp.length-6){ll[li++]=p[i*3];ll[li++]=p[i*3+1];ll[li++]=p[i*3+2];ll[li++]=p[j*3];ll[li++]=p[j*3+1];ll[li++]=p[j*3+2]}}}for(var k=li;k<lp.length;k++)ll[k]=0;lg.attributes.position.needsUpdate=true;pts.rotation.y+=.0006;lns.rotation.y+=.0006;pts.rotation.x+=(m3.y*.05-pts.rotation.x)*.015;pts.rotation.y+=(m3.x*.05-pts.rotation.y)*.015;lns.rotation.x=pts.rotation.x;lns.rotation.y=pts.rotation.y;renderer.render(scene,camera)}animT();
+        window.addEventListener('resize',function(){camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight)});
+        var flC=document.getElementById('flIcons'),icons=['fa-flask','fa-microscope','fa-dna','fa-atom','fa-vial','fa-pills','fa-syringe','fa-magnet','fa-database','fa-shield-halved','fa-microchip','fa-lungs'];
+        for(var i=0;i<14;i++){var ic=document.createElement('i');ic.className='fas '+icons[i%icons.length]+' fl-icon';ic.style.left=Math.random()*100+'%';ic.style.animationDuration=(14+Math.random()*22)+'s';ic.style.animationDelay=(-Math.random()*22)+'s';ic.style.fontSize=(.7+Math.random()*1.1)+'rem';flC.appendChild(ic)}
+        var twEl=document.getElementById('twText'),roles=['Senior Manager','Quality Control Leader','Stability Expert','Regulatory Compliance Specialist','Analytical Sciences Professional','Data Integrity Champion'],ri=0,ci=0,del=false;
+        function tw(){var c=roles[ri];if(del){twEl.textContent=c.substring(0,ci-1);ci--}else{twEl.textContent=c.substring(0,ci+1);ci++}var s=del?35:75;if(!del&&ci===c.length){s=2200;del=true}else if(del&&ci===0){del=false;ri=(ri+1)%roles.length;s=400}setTimeout(tw,s)}tw();
+        var nav=document.getElementById('nav'),btt=document.getElementById('btt'),sBar=document.getElementById('scrBar');
+        window.addEventListener('scroll',function(){var s=scrollY,d=document.documentElement.scrollHeight-innerHeight,sp=s/d;s>80?nav.classList.add('scrolled'):nav.classList.remove('scrolled');s>600?btt.classList.add('vis'):btt.classList.remove('vis');sBar.style.transform='scaleX('+sp+')'});
+        var burger=document.getElementById('burger'),mob=document.getElementById('mob');
+        burger.addEventListener('click',function(){burger.classList.toggle('on');mob.classList.toggle('on')});
+        window.cm=function(){burger.classList.remove('on');mob.classList.remove('on')};
+
+        // WHATSAPP SEND
+        document.getElementById('waSendBtn').addEventListener('click',function(){
+            var first=document.getElementById('waFirstName').value.trim();
+            var last=document.getElementById('waLastName').value.trim();
+            var email=document.getElementById('waEmail').value.trim();
+            var subject=document.getElementById('waSubject').value.trim();
+            var message=document.getElementById('waMessage').value.trim();
+            var name=first+(last?' '+last:'');
+            if(!name&&!message){alert('Please enter your name and message.');return}
+            var lines=[];
+            lines.push('*New Message from Portfolio Website*');
+            lines.push('');
+            if(name) lines.push('*Name:* '+name);
+            if(email) lines.push('*Email:* '+email);
+            if(subject) lines.push('*Subject:* '+subject);
+            if(message) lines.push('*Message:* '+message);
+            lines.push('');
+            lines.push('_Sent via vinodchavan.com_');
+            var text=encodeURIComponent(lines.join('\n'));
+            var url='https://wa.me/919890757745?text='+text;
+            window.open(url,'_blank');
+        });
+
+        function initAnims(){
+            gsap.registerPlugin(ScrollTrigger);
+            gsap.utils.toArray('.rv').forEach(function(el){gsap.to(el,{opacity:1,y:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',toggleActions:'play none none none'}})});
+            gsap.utils.toArray('.rv-l').forEach(function(el){gsap.to(el,{opacity:1,x:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',toggleActions:'play none none none'}})});
+            gsap.utils.toArray('.rv-r').forEach(function(el){gsap.to(el,{opacity:1,x:0,duration:.9,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%',toggleActions:'play none none none'}})});
+            gsap.utils.toArray('.exp-grid,.ach-grid,.skills-grid,.dash-grid').forEach(function(p){gsap.utils.toArray(p.children).forEach(function(c,i){gsap.to(c,{opacity:1,y:0,duration:.7,delay:i*.07,ease:'power3.out',scrollTrigger:{trigger:p,start:'top 82%',toggleActions:'play none none none'}})})});
+            var tlEl=document.querySelector('.tl');if(tlEl)gsap.to('#tlProg',{height:tlEl.scrollHeight+'px',ease:'none',scrollTrigger:{trigger:tlEl,start:'top 50%',end:'bottom 50%',scrub:1}});
+            gsap.utils.toArray('.sk-fill').forEach(function(c){var p=parseInt(c.getAttribute('data-p')),circ=2*Math.PI*39,off=circ-(p/100)*circ;ScrollTrigger.create({trigger:c.closest('.sk'),start:'top 82%',onEnter:function(){c.style.strokeDashoffset=off}})});
+            gsap.utils.toArray('.cnt-num').forEach(function(el){var t=parseInt(el.getAttribute('data-t')),k=el.hasAttribute('data-k');ScrollTrigger.create({trigger:el,start:'top 88%',onEnter:function(){var o={v:0};gsap.to(o,{v:t,duration:2.2,ease:'power2.out',onUpdate:function(){el.textContent=k?Math.floor(o.v).toLocaleString()+'+':Math.floor(o.v)+(t===22?'+':'')}})},once:true})});
+            gsap.to('.hero-text',{y:-50,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:1}});
+        }
+        window.tlexp=function(b){var d=b.nextElementSibling;d.classList.toggle('open');var icon=b.querySelector('i');icon.style.transform=d.classList.contains('open')?'rotate(180deg)':'rotate(0deg)'};
+        window.xptgl=function(h){h.closest('.xp-card').classList.toggle('open')};
+        document.querySelectorAll('.mag').forEach(function(b){b.addEventListener('mousemove',function(e){var r=b.getBoundingClientRect(),x=e.clientX-r.left-r.width/2,y=e.clientY-r.top-r.height/2;b.style.transform='translate('+(x*.15)+'px,'+(y*.15)+'px)'});b.addEventListener('mouseleave',function(){b.style.transform='translate(0,0)'})});
+        document.querySelectorAll('.ach,.exp-card,.dash-card').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,rx=(y-r.height/2)/18,ry=(r.width/2-x)/18;c.style.transform='perspective(1000px) rotateX('+rx+'deg) rotateY('+ry+'deg) translateY(-10px)'});c.addEventListener('mouseleave',function(){c.style.transform='perspective(1000px) rotateX(0) rotateY(0) translateY(0)'})});
+        document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var t=document.querySelector(this.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+    })();
+    </script>
+<script type="text/javascript">
+    (function (l) {
+      if (l.search[1] === "/") {
+        var decoded = l.search
+          .slice(1)
+          .split("&")
+          .map(function (s) {
+            return s.replace(/~and~/g, "&");
+          })
+          .join("?");
+        window.history.replaceState(
+          null,
+          null,
+          l.pathname.slice(0, -1) + decoded + l.hash
+        );
+      }
+    })(window.location);
+  </script>
+</body>
+</html>
